@@ -1,6 +1,5 @@
 import streamlit as st
 import pickle
-import requests
 
 movies = pickle.load(open('movies_list.pkl', 'rb'))
 similarity = pickle.load(open('similarities.pkl', 'rb'))
