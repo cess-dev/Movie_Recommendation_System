@@ -1,0 +1,22 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Data files / Pickle / Models (large files)
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter / IPython checkpoints
+.ipynb_checkpoints/
